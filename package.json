@@ -1,0 +1,15 @@
+{
+  "name": "nuvio-cliver-addon",
+  "version": "1.0.0",
+  "description": "Addon Nuvio para cliver.cc",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "node-cache": "^5.1.2"
+  }
+}
